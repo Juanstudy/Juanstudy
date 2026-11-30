@@ -4,7 +4,7 @@
 
 <hr>
 <h1 align="center">
-  Hey there <img src="./assets/readme/eevee.gif" width="36px" alt="Eevee"> I'm Juan Fierro
+  Hey there <img src="./assets/readme/eevee.gif" width="36px" alt="Eevee"> I'm Juan Pa'
 </h1>
 <hr>
 
